@@ -1,0 +1,92 @@
+[site]
+title = "Yunan Chen(陈钰楠)"
+description = "Research Intern at the ShangHaiTech."
+favicon = "/橘猫.svg"
+
+[author]
+name = "Yunan Chen"
+title = "Research Intern"
+institution = "ShanghaiTech University"
+avatar = "/bio.jpg"
+
+[social]
+# Contact information (leave blank or delete to hide)
+location = "ShanghaiTech University, Shanghai, China"
+# location_url = "https://www.google.com/maps/place/Shanghai,+China"
+location_details = [
+  "Visual & Data Intelligence (VDI) Center,",
+  "ShanghaiTech University, Shanghai, China"
+]
+
+email = "Cynn610@outlook.com"
+
+# google_scholar = "https://scholar.google.com/citations?user=hBqczUEAAAAJ"
+# orcid = "https://orcid.org"
+github = "https://github.com/cynn610"
+# twitter = "https://x.com/lUufXSE5dHVH3r4"
+# linkedin = "https://linkedin.com"
+
+[features]
+# Show a like button on the about page
+enable_likes = false
+
+# Display all subpages on a single page
+enable_one_page_mode = true
+
+[i18n]
+enabled = false
+locales = ["zh", "en"]
+default_locale = "en"
+# "auto" means the locale will be determined by the browser's language setting, "fixed" means the locale will be fixed to the default locale (but can be switched still, if you want to disable, set "enable=false")
+mode = "auto"
+fixed_locale = "en"
+# If true, PRISM will remember user's language preference in browser's localStorage
+persist = true
+# Show a language switcher on the top right corner
+switcher = true
+
+[i18n.labels]
+zh = "中文"
+en = "English"
+
+[[navigation]]
+title = "About"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "Publications"
+type = "page"
+target = "publications"
+href = "/publications"
+
+[[navigation]]
+title = "Services"
+type = "page"
+target = "services"
+href = "/services"
+hidden = true
+
+
+[[navigation]]
+title = "Teaching"
+type = "page"
+target = "teaching"
+href = "/teaching"
+hidden = true
+
+[[navigation]]
+title = "Awards"
+type = "page"
+target = "awards"
+href = "/awards"
+hidden = true
+
+
+[[navigation]]
+title = "CV"
+type = "page"
+target = "cv"
+href = "/cv"
+hidden = true

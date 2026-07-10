@@ -1,0 +1,3 @@
+I'm a research intern in the Visual & Data Intelligence (VDI) Center, [4DVLab](https://4dvlab.github.io/) at ShanghaiTech University, advised by [Prof. Yuexin Ma](http://yuexinma.me). 
+
+My current research focuses on versatile interaction control for simulated characters and humanoid robots🧠🤖.

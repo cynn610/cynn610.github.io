@@ -1,0 +1,15 @@
+@inproceedings{li2025seb,
+  title={SEB-Naver: A SE(2)-based Local Navigation Framework for Car-like Robots on Uneven Terrain},
+  author={Xiaoying Li* and Long Xu* and Xiaolin Huang* and Donglai Xue and Zhihao Zhang and Zhichao Han and Chao Xu and Yanjun Cao and Fei Gao},
+  booktitle={2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  pages={5792--5799},
+  year={2025},
+  organization={IEEE},
+  selected = {true},
+  preview={seb.mp4},
+  description={Real-time SE(2)-based local navigation framework for car-like robots on uneven terrain.},
+  url={},
+  arxiv={2503.02412},
+  code = {https://github.com/ZJU-FAST-Lab/seb_naver/},
+  video={https://www.bilibili.com/video/BV1yBRpYmEmX/}
+}
